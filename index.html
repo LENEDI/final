@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>词语编年史 · 星河长卷 · 《咬文嚼字》年度十大流行语 2016—2026</title>
+<style>
+:root{
+  --ink:#e9ecff; --muted:#9aa3c7; --paper:#f3ead4; --paper-ink:#2b2418;
+  --gold:#d9b26a; --cyan:#7ee8fa; --violet:#a78bfa; --deep:#070a1c;
+  --glass:rgba(18,22,48,.62); --line:rgba(180,195,255,.16);
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+  --sans:"PingFang SC","Microsoft YaHei","WenQuanYi Micro Hei",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--ink);font-family:var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+button{font-family:inherit;cursor:pointer}
+a{color:inherit;text-decoration:none}
+
+/* ---------- 宇宙底层 ---------- */
+#sky{position:fixed;inset:0;z-index:0;background:
+  radial-gradient(1200px 800px at 78% 12%,rgba(88,60,160,.30),transparent 65%),
+  radial-gradient(900px 700px at 12% 78%,rgba(20,100,160,.24),transparent 62%),
+  radial-gradient(1400px 1000px at 50% 50%,rgba(30,26,70,.42),transparent 70%),
+  linear-gradient(180deg,#05071a 0%,#090d26 45%,#060a1e 100%);}
+#stars{position:fixed;inset:0;z-index:1;pointer-events:none}
+.nebula{position:fixed;z-index:1;pointer-events:none;border-radius:50%;filter:blur(70px);opacity:.28}
+.n1{width:520px;height:520px;left:-140px;top:18%;background:#3d2f8f}
+.n2{width:460px;height:460px;right:-120px;top:52%;background:#0d6f9c}
+.n3{width:380px;height:380px;left:46%;bottom:-160px;background:#7a3b8f}
+#app{position:relative;z-index:2}
+
+/* ---------- 顶栏 ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:60;backdrop-filter:blur(14px);
+  background:linear-gradient(180deg,rgba(6,9,26,.88),rgba(6,9,26,.42));border-bottom:1px solid var(--line)}
+.hd{max-width:1400px;margin:auto;height:64px;padding:0 28px;display:flex;align-items:center;gap:26px}
+.brand{font-family:var(--serif);font-size:19px;letter-spacing:.14em;white-space:nowrap;
+  background:linear-gradient(90deg,#fff,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.28em;color:var(--muted);-webkit-text-fill-color:var(--muted);margin-top:2px}
+nav{display:flex;gap:4px;flex:1;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{background:none;border:0;color:var(--muted);font-size:12.5px;letter-spacing:.08em;padding:8px 11px;border-radius:20px;white-space:nowrap;transition:.25s}
+nav button:hover,nav button.on{color:#fff;background:rgba(126,232,250,.10);box-shadow:inset 0 0 0 1px rgba(126,232,250,.25)}
+.hd-right{display:flex;align-items:center;gap:12px;font-size:11px;color:var(--muted);white-space:nowrap}
+.kbd{border:1px solid var(--line);border-radius:6px;padding:3px 8px;font-family:monospace;color:var(--cyan)}
+
+/* ---------- 通用 ---------- */
+.sec-title{font-family:var(--serif);font-size:clamp(26px,3.4vw,44px);letter-spacing:.12em;margin:0 0 10px}
+.sec-sub{color:var(--muted);font-size:13px;letter-spacing:.16em;margin:0 0 34px}
+.eyebrow{font-size:10px;letter-spacing:.42em;color:var(--cyan);text-transform:uppercase;margin-bottom:16px}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:11px;color:var(--muted);letter-spacing:.1em}
+
+/* ---------- Hero ---------- */
+#hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:110px 24px 70px;position:relative}
+.hero-ring{position:absolute;width:min(76vw,760px);aspect-ratio:1;border:1px solid rgba(150,170,255,.13);border-radius:50%;animation:spin 90s linear infinite}
+.hero-ring::before,.hero-ring::after{content:"";position:absolute;inset:12%;border:1px dashed rgba(150,170,255,.10);border-radius:50%}
+.hero-ring::after{inset:26%;border-style:solid;border-color:rgba(126,232,250,.10)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-inner{position:relative;z-index:2;max-width:820px}
+.hero-en{font-size:11px;letter-spacing:.46em;color:var(--cyan);margin-bottom:22px}
+.hero-en span{color:var(--muted)}
+#hero h1{font-family:var(--serif);font-size:clamp(52px,9vw,120px);letter-spacing:.16em;margin:0 0 6px;font-weight:500;
+  text-shadow:0 0 34px rgba(126,232,250,.35),0 0 90px rgba(167,139,250,.28)}
+.hero-sub{font-family:var(--serif);font-size:clamp(15px,2vw,22px);letter-spacing:.3em;color:var(--gold);margin:0 0 30px}
+.hero-desc{max-width:600px;margin:0 auto 34px;font-size:13.5px;line-height:2.1;color:#b9c0e0;letter-spacing:.04em}
+.hero-stats{display:flex;gap:0;justify-content:center;margin:0 0 42px;flex-wrap:wrap}
+.stat{padding:0 26px;border-right:1px solid var(--line)}
+.stat:last-child{border:0}
+.stat b{display:block;font-family:var(--serif);font-size:30px;color:#fff;font-weight:500}
+.stat span{font-size:10px;letter-spacing:.22em;color:var(--muted)}
+.scroll-hint{font-size:11px;letter-spacing:.3em;color:var(--cyan);animation:float 2.6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(9px);opacity:.55}}
+
+/* ---------- 星河 / 轨道 ---------- */
+#galaxy{min-height:100vh;padding:120px 24px 100px;position:relative}
+.g-head{text-align:center;margin-bottom:10px}
+#orbit{position:relative;height:min(70vh,660px);margin-top:10px}
+.orbit-line{position:absolute;inset:8% 6%;border:1px dashed rgba(160,180,255,.14);border-radius:50%;pointer-events:none}
+.orbit-line.two{inset:20% 20%;border-style:solid;border-color:rgba(126,232,250,.08)}
+.planet{position:absolute;width:86px;height:86px;transform:translate(-50%,-50%);cursor:pointer;text-align:center;transition:filter .35s}
+.planet .sphere{width:100%;height:100%;border-radius:50%;position:relative;
+  background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.92),var(--pc) 38%,var(--pd) 72%,#05060f 100%);
+  box-shadow:0 0 26px var(--pg),inset -12px -10px 26px rgba(0,0,0,.55);animation:bob 6s ease-in-out infinite}
+.planet:nth-child(even) .sphere{animation-delay:-3s}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.planet .sphere::after{content:"";position:absolute;inset:-9px;border-radius:50%;border:1px solid var(--pg);opacity:.32;transform:rotate(-22deg) scaleY(.42)}
+.planet .yr{position:absolute;left:50%;bottom:-30px;transform:translateX(-50%);font-family:var(--serif);font-size:15px;letter-spacing:.1em;color:#dfe4ff;white-space:nowrap}
+.planet .tip{position:absolute;left:50%;bottom:-56px;transform:translateX(-50%) translateY(6px);width:230px;font-size:11px;line-height:1.6;color:#cfd6ff;
+  background:var(--glass);border:1px solid var(--line);border-radius:10px;padding:9px 12px;opacity:0;pointer-events:none;transition:.3s;backdrop-filter:blur(8px)}
+.planet:hover{filter:brightness(1.18)}
+.planet:hover .sphere{box-shadow:0 0 48px var(--pg),inset -12px -10px 26px rgba(0,0,0,.5)}
+.planet:hover .tip{opacity:1;transform:translateX(-50%) translateY(0)}
+.legend{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-top:46px;font-size:11px;color:var(--muted);letter-spacing:.1em}
+.legend i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);margin-right:8px;vertical-align:middle}
+
+/* ---------- 星球视图（第二层） ---------- */
+#planetView{position:fixed;inset:0;z-index:70;display:none;background:
+  radial-gradient(900px 700px at 50% 44%,rgba(50,38,110,.55),transparent 70%),rgba(4,6,20,.94);backdrop-filter:blur(9px)}
+#planetView.open{display:block;animation:zoomIn .55s cubic-bezier(.2,.9,.25,1)}
+@keyframes zoomIn{from{opacity:0;transform:scale(.86)}to{opacity:1;transform:scale(1)}}
+.pv-top{position:absolute;top:0;left:0;right:0;height:74px;display:flex;align-items:center;gap:20px;padding:0 30px;border-bottom:1px solid var(--line);background:rgba(6,9,26,.6)}
+.back-btn{background:none;border:1px solid var(--line);color:var(--cyan);border-radius:20px;padding:8px 16px;font-size:12px;letter-spacing:.1em;transition:.25s}
+.back-btn:hover{background:rgba(126,232,250,.12)}
+.pv-title{font-family:var(--serif);font-size:21px;letter-spacing:.16em}
+.pv-meta{font-size:11px;color:var(--muted);letter-spacing:.1em;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pv-pick{font-family:var(--serif);font-size:12px;color:var(--gold)}
+.pv-stage{position:absolute;top:74px;bottom:0;left:0;right:0;display:flex;align-items:center;justify-content:center;padding:18px}
+#treeStage{position:relative;width:min(1120px,94vw);height:min(76vh,720px)}
+#branches{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:2}
+#branches path{fill:none;stroke:url(#branchGrad);stroke-width:1.6;vector-effect:non-scaling-stroke;opacity:.85;stroke-linecap:round}
+#branches .trunk{stroke-width:4.5;stroke:url(#trunkGrad)}
+#branches .twiglet{stroke-width:1;opacity:.42}
+#branches circle{fill:var(--cyan);opacity:.75;filter:drop-shadow(0 0 6px var(--cyan))}
+.leaf{animation:twinkle 3.2s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.25}}
+.ground{position:absolute;left:50%;bottom:calc(-1 * min(720px,64vw) + 86px);width:min(720px,64vw);aspect-ratio:1;border-radius:50%;
+  transform:translateX(-50%);z-index:1;opacity:.62;
+  background:radial-gradient(circle at 34% 22%,rgba(255,255,255,.62),var(--pc) 34%,var(--pd) 74%,#05060f 100%);
+  box-shadow:0 -12px 90px var(--pg),inset 0 16px 50px rgba(0,0,0,.45)}
+.ground::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1px solid var(--pg);opacity:.5;transform:scaleY(.42) rotate(-14deg)}
+.tree-core{position:absolute;left:50%;bottom:2%;transform:translateX(-50%);font-size:10px;letter-spacing:.3em;color:rgba(126,232,250,.55);white-space:nowrap;z-index:3}
+#nodeLayer{position:absolute;inset:0;z-index:3}
+.word-node{position:absolute;transform:translate(-50%,-50%);max-width:158px;min-width:74px;padding:8px 11px;border-radius:12px;
+  background:linear-gradient(145deg,rgba(28,34,72,.92),rgba(14,18,44,.92));border:1px solid rgba(126,232,250,.28);
+  color:#eaf6ff;font-size:12px;line-height:1.5;text-align:center;letter-spacing:.02em;cursor:pointer;
+  box-shadow:0 0 14px rgba(126,232,250,.10);animation:nodeIn .6s backwards;transition:.28s}
+@keyframes nodeIn{from{opacity:0;transform:translate(-50%,-50%) scale(.5)}}
+.word-node:hover{border-color:var(--cyan);box-shadow:0 0 26px rgba(126,232,250,.5);transform:translate(-50%,-50%) scale(1.09);z-index:5}
+.word-node::before{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 9px var(--cyan);left:50%;bottom:-3px;transform:translateX(-50%)}
+.word-node .no{display:block;font-size:9px;letter-spacing:.14em;color:var(--cyan);margin-top:4px;opacity:.8}
+.pv-hint{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:11px;color:var(--muted);letter-spacing:.16em}
+
+/* ---------- 词条档案（第三层） ---------- */
+#wordCard{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:26px;background:rgba(3,5,18,.78);backdrop-filter:blur(10px)}
+#wordCard.open{display:flex;animation:zoomIn .4s cubic-bezier(.2,.9,.25,1)}
+.card{width:min(760px,96vw);max-height:88vh;overflow:auto;border-radius:20px;padding:34px 38px 30px;position:relative;
+  background:linear-gradient(160deg,rgba(24,29,64,.98),rgba(10,13,36,.99));border:1px solid rgba(126,232,250,.28);
+  box-shadow:0 0 70px rgba(90,120,255,.22),0 30px 80px rgba(0,0,0,.6)}
+.card::before{content:"";position:absolute;inset:0;border-radius:20px;pointer-events:none;
+  background:radial-gradient(420px 180px at 90% 0%,rgba(126,232,250,.10),transparent 70%)}
+.card-top{display:flex;align-items:flex-start;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}
+.card h2{font-family:var(--serif);font-size:clamp(26px,4vw,38px);font-weight:500;letter-spacing:.08em;margin:0;flex:1;line-height:1.35}
+.card-tag{font-size:10px;letter-spacing:.2em;color:var(--cyan);border:1px solid rgba(126,232,250,.3);border-radius:999px;padding:5px 11px;white-space:nowrap}
+.close-x{position:absolute;top:18px;right:20px;background:none;border:1px solid var(--line);color:var(--muted);width:30px;height:30px;border-radius:50%;font-size:15px}
+.close-x:hover{color:#fff;border-color:var(--cyan)}
+.field{margin-bottom:20px}
+.field .lab{font-size:10px;letter-spacing:.28em;color:var(--gold);margin-bottom:9px;display:flex;align-items:center;gap:9px}
+.field .lab::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,rgba(217,178,106,.35),transparent)}
+.field .val{font-family:var(--serif);font-size:15px;line-height:2;color:#dfe5ff;letter-spacing:.02em}
+.field .val.quote{background:rgba(126,232,250,.06);border-left:2px solid var(--cyan);padding:13px 16px;border-radius:0 10px 10px 0;color:#fff}
+.field .val.empty{color:var(--muted);font-family:var(--sans);font-size:12.5px;letter-spacing:.06em}
+.card-note{font-size:10.5px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:14px;margin-top:6px}
+.card-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px;flex-wrap:wrap}
+.nav-word{background:none;border:1px solid var(--line);color:var(--muted);border-radius:20px;padding:8px 14px;font-size:12px;transition:.25s}
+.nav-word:hover{color:var(--cyan);border-color:var(--cyan)}
+
+/* ---------- 画卷 ---------- */
+#scrollSec{padding:120px 0 90px;text-align:center;position:relative}
+.scroll-head{padding:0 24px}
+.rod-wrap{max-width:1280px;margin:38px auto 0;padding:0 20px;position:relative}
+.rod{height:22px;border-radius:12px;background:linear-gradient(180deg,#8a6a3c,#4a3620 55%,#2b1e12);box-shadow:0 6px 18px rgba(0,0,0,.55);position:relative;z-index:3}
+.rod::before,.rod::after{content:"";position:absolute;top:-6px;width:16px;height:34px;border-radius:5px;background:linear-gradient(90deg,#d9b26a,#7a5a2c);box-shadow:0 0 12px rgba(217,178,106,.35)}
+.rod::before{left:-6px}.rod::after{right:-6px}
+.rod.bottom{margin-top:0}
+#scrollPaper{max-width:1240px;margin:0 auto;overflow:hidden;position:relative;
+  background:
+    repeating-linear-gradient(0deg,transparent 0,transparent 37px,rgba(120,95,55,.045) 38px),
+    linear-gradient(100deg,#e9dcbc,#f6eed9 18%,#f2e8cf 62%,#e6d7b4);
+  box-shadow:inset 0 0 60px rgba(120,90,45,.22),0 24px 60px rgba(0,0,0,.5);
+  width:0;opacity:0;transition:width 1.05s cubic-bezier(.22,.8,.25,1),opacity .7s;
+  color:var(--paper-ink);text-align:left}
+#scrollPaper.open{width:100%;opacity:1}
+.paper-inner{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;
+  scrollbar-color:rgba(120,90,45,.5) transparent;min-width:1240px}
+.panel{min-width:1240px;scroll-snap-align:start;padding:46px 54px 54px;min-height:520px;position:relative;border-right:1px solid rgba(120,90,45,.22)}
+.panel::after{content:"";position:absolute;top:0;right:0;bottom:0;width:14px;background:linear-gradient(90deg,transparent,rgba(120,90,45,.13))}
+.panel h3{font-family:var(--serif);font-size:27px;letter-spacing:.14em;margin:0 0 6px;font-weight:500}
+.panel .pn{font-size:10px;letter-spacing:.3em;color:#9a7c46;margin-bottom:22px}
+.panel p.lead{font-family:var(--serif);font-size:13.5px;line-height:2;color:#5b4c34;max-width:900px;margin:0 0 22px}
+.stamp{position:absolute;right:60px;top:42px;width:66px;height:66px;border:2px solid rgba(168,52,42,.65);border-radius:8px;
+  display:flex;align-items:center;justify-content:center;transform:rotate(-11deg);color:rgba(168,52,42,.75);
+  font-family:var(--serif);font-size:14px;line-height:1.25;text-align:center;letter-spacing:.06em;opacity:.8}
+.paper-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.paper-tools input,.paper-tools select{font-family:inherit;font-size:12px;padding:8px 12px;border-radius:8px;border:1px solid rgba(120,90,45,.35);background:rgba(255,255,255,.45);color:#3b3020;outline:none}
+.paper-tools input{width:230px}
+.paper-tools .count{font-size:11px;color:#8a744c;letter-spacing:.1em}
+.corp-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px 26px;max-height:340px;overflow:auto;padding-right:10px}
+.corp{font-size:12px;line-height:1.7;padding:8px 10px;border-bottom:1px dashed rgba(120,90,45,.28);cursor:pointer;transition:.2s}
+.corp:hover{background:rgba(168,52,42,.06)}
+.corp b{font-family:var(--serif);font-size:14px;font-weight:600;margin-right:8px}
+.corp em{font-style:normal;font-size:10px;color:#9a7c46;margin-right:8px}
+.corp span{color:#6a5a3e}
+.map-grid{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+.map-dot{width:118px;text-align:center;cursor:pointer;transition:.3s}
+.map-dot i{display:block;width:62px;height:62px;margin:0 auto 9px;border-radius:50%;
+  background:radial-gradient(circle at 30% 28%,#fff,var(--pc) 40%,var(--pd) 78%,#221a10);box-shadow:0 0 16px var(--pg)}
+.map-dot:hover{transform:translateY(-6px)}
+.map-dot b{font-family:var(--serif);font-size:14px;font-weight:500}
+.map-dot small{display:block;font-size:10px;color:#8a744c;margin-top:3px}
+.slice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.slice{border:1px solid rgba(120,90,45,.3);border-radius:8px;padding:14px 16px;background:rgba(255,255,255,.28);position:relative}
+.slice .y{font-size:10px;letter-spacing:.2em;color:#9a7c46}
+.slice q{font-family:var(--serif);font-size:13.5px;line-height:1.8;display:block;margin-top:7px;color:#3b3020}
+.src-list{columns:2;column-gap:40px;font-size:13px;line-height:2.3}
+.src-list div{border-bottom:1px dashed rgba(120,90,45,.3);break-inside:avoid}
+.src-list b{font-family:var(--serif);font-size:16px;margin-right:12px}
+.decode{max-height:380px;overflow:auto;padding-right:12px}
+.decode-item{border-left:2px solid rgba(168,52,42,.55);padding:0 0 0 18px;margin-bottom:24px}
+.decode-item h4{font-family:var(--serif);font-size:17px;margin:0 0 8px;font-weight:600}
+.decode-item h4 span{font-family:var(--sans);font-size:10px;letter-spacing:.2em;color:#9a7c46;margin-right:10px}
+.decode-item p{font-family:var(--serif);font-size:13px;line-height:2.05;color:#4b3f2b;margin:0}
+.paper-nav{display:flex;gap:8px;justify-content:center;margin-top:24px;flex-wrap:wrap}
+.paper-nav button{background:rgba(255,255,255,.35);border:1px solid rgba(120,90,45,.4);color:#4b3f2b;border-radius:20px;padding:8px 16px;font-size:12px;letter-spacing:.08em;transition:.25s}
+.paper-nav button:hover,.paper-nav button.on{background:rgba(168,52,42,.12);border-color:rgba(168,52,42,.6)}
+.scroll-toggle{background:none;border:1px solid rgba(217,178,106,.55);color:var(--gold);border-radius:30px;padding:12px 30px;font-size:13px;letter-spacing:.22em;margin-top:26px;transition:.3s}
+.scroll-toggle:hover{background:rgba(217,178,106,.12);box-shadow:0 0 26px rgba(217,178,106,.22)}
+.scroll-tip{font-size:11px;color:var(--muted);letter-spacing:.14em;margin-top:14px}
+
+footer{padding:50px 24px 70px;text-align:center;border-top:1px solid var(--line);color:var(--muted);font-size:11px;letter-spacing:.14em;line-height:2.2}
+footer b{font-family:var(--serif);color:var(--gold);font-weight:500;font-size:14px;letter-spacing:.2em}
+
+@media (max-width:760px){
+  .hd{padding:0 14px;gap:12px}.brand{font-size:15px}.hd-right{display:none}
+  #orbit{height:620px}.planet{width:62px;height:62px}.planet .yr{font-size:12px;bottom:-24px}.planet .tip{display:none}
+  #treeStage{height:70vh}.word-node{max-width:106px;font-size:10.5px;padding:6px 7px}
+  .card{padding:26px 20px}.panel{padding:32px 24px;min-width:100vw}
+  .paper-inner,.panel{min-width:100vw}.panel{min-width:100vw}
+  .corp-list,.src-list,.slice-grid{grid-template-columns:1fr;columns:1}
+  .stamp{display:none}.map-dot{width:86px}.map-dot i{width:48px;height:48px}
+  .pv-pick,.pv-meta{display:none}.pv-title{font-size:16px;white-space:nowrap}.pv-top{gap:12px;padding:0 16px}
+}
+</style>
+</head>
+<body>
+<div id="sky"></div><canvas id="stars"></canvas>
+<div class="nebula n1"></div><div class="nebula n2"></div><div class="nebula n3"></div>
+
+<div id="app">
+<header>
+  <div class="hd">
+    <div class="brand">词语编年史<small>YAO WEN JIAO ZI · ANNUAL BUZZWORDS</small></div>
+    <nav id="nav">
+      <button data-go="hero" class="on">词语编年史</button>
+      <button data-go="galaxy">编年长卷</button>
+      <button data-go="scrollSec" data-panel="0">词条总库</button>
+      <button data-go="scrollSec" data-panel="1">词语星图</button>
+      <button data-go="scrollSec" data-panel="2">切片观察</button>
+      <button data-go="scrollSec" data-panel="3">来源索引</button>
+      <button data-go="scrollSec" data-panel="4">年度解码</button>
+    </nav>
+    <div class="hd-right"><span class="kbd">/</span> 快速检索　<span class="kbd">ESC</span> 逐层返回</div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="hero">
+  <div class="hero-ring"></div>
+  <div class="hero-inner">
+    <div class="hero-en">A CHRONICLE OF CHINESE BUZZWORDS <span>· 2016—2026</span></div>
+    <h1>词语编年史</h1>
+    <div class="hero-sub">十一年，一百一十个词，与它们的出处。</div>
+    <p class="hero-desc">词表与顺序严格取自《咬文嚼字》编辑部历年发布的「十大流行语」；每条附一句简单解释，以及公开报道中出现过的原句或官方释义用例，并逐项标注来源。可按年份翻阅，也可逐词检索。</p>
+    <div class="hero-stats">
+      <div class="stat"><b>11</b><span>个年度 ANNUAL LISTS</span></div>
+      <div class="stat"><b>110</b><span>条词条 OFFICIAL ENTRIES</span></div>
+      <div class="stat"><b>2016—2026</b><span>TIME SPAN</span></div>
+    </div>
+    <div class="scroll-hint">向 下 翻 阅 长 卷 ↓</div>
+  </div>
+</section>
+
+<!-- ============ 星河 ============ -->
+<section id="galaxy">
+  <div class="g-head">
+    <div class="eyebrow">01 / ANNUAL LIST</div>
+    <h2 class="sec-title">编年长卷</h2>
+    <p class="sec-sub">按年份翻阅当年榜单，顺序为官方发布顺序。点击任意词条，查看完整档案与依据来源。</p>
+  </div>
+  <div id="orbit"><div class="orbit-line"></div><div class="orbit-line two"></div></div>
+  <div class="legend">
+    <span><i></i>一颗星球 = 一个年度</span>
+    <span><i style="background:var(--violet);box-shadow:0 0 10px var(--violet)"></i>点击星球 → 放大该年词树</span>
+    <span><i style="background:var(--gold);box-shadow:0 0 10px var(--gold)"></i>点击词 → 展开词条档案</span>
+  </div>
+</section>
+
+<!-- ============ 画卷 ============ -->
+<section id="scrollSec">
+  <div class="scroll-head">
+    <div class="eyebrow">02 / CORPUS &amp; SCROLL</div>
+    <h2 class="sec-title">卷中别册</h2>
+    <p class="sec-sub">词条总库 · 词语星图 · 切片观察 · 来源索引 · 年度解码，收作一封画卷</p>
+    <button id="toggleScroll" class="scroll-toggle">展 开 画 卷</button>
+    <div class="scroll-tip">展开后左右滚动或点击下方栏目名，逐段阅卷</div>
+  </div>
+  <div class="rod-wrap"><div class="rod"></div></div>
+  <div id="scrollPaper">
+    <div class="paper-inner" id="paperInner">
+
+      <div class="panel" id="panel-0">
+        <div class="stamp">咬文<br>嚼字</div>
+        <h3>词条总库</h3><div class="pn">02 / CORPUS · 110 条官方词表全量可检索</div>
+        <p class="lead">110 条官方词表全量可检索。按年份筛选，或直接搜索词形、释义与例句。</p>
+        <div class="paper-tools">
+          <input id="corpSearch" placeholder="按 / 快速检索词形、释义与例句">
+          <select id="corpYear"></select>
+          <span class="count" id="corpCount"></span>
+        </div>
+        <div class="corp-list" id="corpList"></div>
+      </div>
+
+      <div class="panel" id="panel-1">
+        <div class="stamp">星图<br>索引</div>
+        <h3>词语星图</h3><div class="pn">MAP OF PLANETS · 11 个年度坐标</div>
+        <p class="lead">十一年，十一颗星球。点选任意一颗，即可回到编年长卷并放大对应年度的词树。</p>
+        <div class="map-grid" id="mapGrid"></div>
+      </div>
+
+      <div class="panel" id="panel-2">
+        <div class="stamp">年度<br>摘句</div>
+        <h3>切片观察</h3><div class="pn">SLICES · 每年一句，十一年十一帧</div>
+        <p class="lead">年度摘句 · 原句 / 用例，逐年切片。</p>
+        <div class="slice-grid" id="sliceGrid"></div>
+      </div>
+
+      <div class="panel" id="panel-3">
+        <div class="stamp">来源<br>可考</div>
+        <h3>来源索引</h3><div class="pn">SOURCES · 各年度主要依据</div>
+        <p class="lead">词表与顺序严格取自《咬文嚼字》编辑部历年发布的「十大流行语」；每条附一句简单解释，以及公开报道中出现过的原句或官方释义用例，并逐项标注来源。</p>
+        <div class="src-list" id="srcList"></div>
+      </div>
+
+      <div class="panel" id="panel-4">
+        <div class="stamp" style="border-color:rgba(168,52,42,.9)">逐年<br>解码</div>
+        <h3>年度解码</h3><div class="pn">ANNUAL DECODING · 十一年，十一帧词语气候</div>
+        <div class="decode" id="decodeList"></div>
+      </div>
+
+    </div>
+  </div>
+  <div class="rod-wrap"><div class="rod bottom"></div></div>
+  <div class="paper-nav" id="paperNav"></div>
+</section>
+
+<footer>
+  <b>词语编年史</b><br>
+  A Chronicle of Chinese Buzzwords · 2016—2026<br>
+  词表与顺序取自《咬文嚼字》编辑部历年发布的「十大流行语」
+</footer>
+</div>
+
+<!-- ============ 第二层：星球词树 ============ -->
+<div id="planetView">
+  <div class="pv-top">
+    <button class="back-btn" id="pvBack">← 返回星河</button>
+    <div class="pv-title" id="pvTitle"></div>
+    <div class="pv-meta" id="pvMeta"></div>
+    <div class="pv-pick" id="pvPick"></div>
+  </div>
+  <div class="pv-stage">
+    <div id="treeStage">
+      <div class="ground" id="ground"></div>
+      <svg id="branches" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="branchGrad" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0%" stop-color="#d9b26a" stop-opacity=".9"/><stop offset="100%" stop-color="#7ee8fa" stop-opacity=".95"/>
+          </linearGradient>
+          <linearGradient id="trunkGrad" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0%" stop-color="#8a6a3c"/><stop offset="100%" stop-color="#a78bfa"/>
+          </linearGradient>
+        </defs>
+        <path class="trunk" d="M50,90 C48,72 52,56 50,40 C49,28 51,18 50,10"/>
+        <g id="branchPaths"></g><g id="leafs"></g>
+      </svg>
+      <div id="nodeLayer"></div>
+      <div class="tree-core">ANNUAL LIST · 十个词，十根枝桠</div>
+    </div>
+  </div>
+  <div class="pv-hint">点击枝桠上的词语 → 进一步放大，查看原始意思、流行语义与例句</div>
+</div>
+
+<!-- ============ 第三层：词条档案 ============ -->
+<div id="wordCard"><div class="card" id="cardBody"></div></div>
+
+<script>
+/* =====================================================================
+   数据层：11 个年度 × 10 条官方词条，词名 / 释义 / 原句·用例 均取自原档案
+   每条 = [词形, 释义全文, "原句"|"用例", 例句或用例文字]
+   ===================================================================== */
+const YEARS = [
+{y:2016, src:"中国作家网 / 文汇报", pick:"我已经用尽洪荒之力啦", pickFrom:"洪荒之力", words:[
+["洪荒之力","形容超乎想象的巨大能量。源自 2016 年 8 月傅园慧里约奥运会赛后采访。","原句","我已经用尽洪荒之力啦"],
+["吃瓜群众","不发言只围观的普通网民；后扩大为对某议题不了解或有意保持沉默的围观者。","用例","吃瓜群众"],
+["工匠精神","本指手艺工人对产品精雕细琢、追求极致的理念，后扩展到任何行业「精益求精，力求完美」的精神。","原句","培育精益求精的「工匠精神」"],
+["小目标","走红后与本义相反，指普通人难以达到的「大目标」，含娱乐与自嘲意味。","原句","最好先定一个能达到的小目标，比如我先挣它 1 个亿"],
+["友谊的小船说翻就翻","源自 2016 年 3 月画师「喃东尼」的微博漫画《友谊的小船说翻就翻》，意思是朋友之间的友谊很脆弱、随时都有打碎的可能；网民纷纷配上新文字，掀起一场「翻船体」造句大赛。","用例","友谊的小船，说翻就翻"],
+["一言不合就xx","「一言不合」本义为一句话说得不投机；这一流行语如今使用已经泛化，更多地表示「任性」「动不动」，词尾可替换，如「老师一言不合就表扬学生」。","用例","一言不合就 XX"],
+["供给侧","经济领域「供给侧」相关表述的缩略；2016 年十大流行语之一。","用例","供给侧"],
+["葛优躺","图片源自情景剧《我爱我家》，葛优饰演的「二混子」像一摊烂泥瘫坐在沙发上；2016 年 7 月「葛优躺」表情包走红，网民便把极其懒散的瘫坐姿势称作「葛优躺」。","用例","葛优躺"],
+["套路","汉语中本有「套路」一词，指编制成套的武术动作，也指成系统的技术、方式、方法；2016 年网络流行语中翻出新意，泛指经过精心编制、用来迷惑人的说法或做法，甚至诡计、陷阱。","用例","套路"],
+["蓝瘦，香菇","「难受，想哭」的方言空耳，2016 年由一段素人自拍视频走红。","原句","蓝瘦，香菇"]]},
+
+{y:2017, src:"央广网 / 光明融媒", pick:"不忘初心，方得始终", pickFrom:"不忘初心", words:[
+["不忘初心","即不忘本意、不忘初衷。2017 年「不忘初心，牢记使命」成为党的十九大主题关键词，由此迅速流行开来，广泛用于各行各业中。","原句","不忘初心，方得始终"],
+["砥砺奋进","砥砺，本义为磨刀石，引申指磨炼；砥砺奋进，即在磨炼中奋勇前进。2017 年各地开展以「砥砺奋进的五年」为主题的宣传活动后，迅速流行于各类媒体。","用例","砥砺奋进"],
+["共享","义为共同享有、共同享用。共享单车解决了从住宅到公交站台、地铁的「最后一公里」问题，「共享充电宝」「共享雨伞」等相继出现，成为互联网与移动支付技术成熟条件下的新经济模式。","用例","共享"],
+["有温度","意思是让人感受到热度、暖意，含义由物理层面扩展到人文层面；其流行反映了人们对城市化建设中的人性化要求。","用例","有温度"],
+["流量","本义是单位时间内通过河、渠、管道或道路的流体、车辆、人员数量；互联网时代也指网站访问量及手机上网所耗字节数，娱乐圈借以形容粉丝多、人气高、影响广、商业价值大的明星。","用例","流量"],
+["可能XXX假XXX","句式由调侃期末考试成绩不理想的表情包衍生并传遍社交平台；「假」不指不真实、伪造，而是指使用效果不佳、违反常理、不合预期，是一种主观感受。","用例","可能 XXX 假 XXX"],
+["油腻","本指「含油过多」；2017 年因一条谈「中年男性去油腻步骤」的微博引爆网络，后扩大为油腔滑调、世故圆滑、不修边幅等。","原句","中年男性去油腻步骤"],
+["尬","由「尬舞」等词独立出来的流行用法，义同「尴尬」。","用例","尬聊"],
+["怼","读 duì，本义为怨恨；在河南方言中表示收拾、冲撞，后用来表示故意找茬、反抗、反对，又衍生出「比拼」「竞争」义。","用例","怼"],
+["打call","源自演唱会现场观众跟随音乐挥动荧光棒与台上互动，进入我国后扩大为表达对某人、某事、某物的支持和赞成。","用例","打 call"]]},
+
+{y:2018, src:"株洲日报", pick:"构建「人类命运共同体」", pickFrom:"命运共同体", words:[
+["命运共同体","在相同条件下结成的命运攸关的集体，源自「人类命运共同体」。","原句","构建「人类命运共同体」"],
+["锦鲤","本是一种高档观赏鱼。2018 年支付宝「中国锦鲤」抽奖引发转发锦鲤图像祈愿的热潮，「锦鲤」成为「好运」的象征，后泛指在小概率事件中运气极佳的人。","用例","锦鲤"],
+["店小二","原指旧时茶馆、酒肆、旅店负责接待顾客的伙计；后演化出新义，指推进经济发展、为企业提供周到服务的政府部门及领导干部。","原句","政府部门、领导干部要当好服务企业、服务基层的「店小二」"],
+["教科书式","源自 2018 年 5 月上海民警街头执法视频被网民称为「教科书式执法」，用来指规范的、典范的、标准的。","原句","教科书式执法"],
+["官宣","应是从「官网」「官微」衍生而来，义为「官方宣布」；其「官方」指某种权利的拥有方，把个人、机构等非官方行为称为「官方」，也有强调权威性、可靠性的意味。","用例","官宣"],
+["确认过眼神","出自林俊杰《醉赤壁》歌词，走红后仅表示「确认过」「甄别过」，与眼神不一定有关。","原句","确认过眼神，我遇上对的人"],
+["退群","群，指在微信、QQ 等社交平台建立的、供一定数量人群交流的小组；退群即退出某个交流小组，后含义引申、使用范围扩大，也指退出某一群体。","用例","退群"],
+["佛系","外来词，源自 2014 年日本某杂志介绍的「佛系男子」；义指不争不抢、不求输赢、不苛求、不在乎、不计较、看淡一切、随遇而安的生活态度。","用例","佛系"],
+["巨婴","本指体形巨大的婴儿；近年用来指心理滞留在婴儿阶段的成年人。这类人以自我为中心、缺乏规则意识，一旦出现超乎自己预期的情况，就会情绪失控、产生过激的非理性行为。","用例","巨婴"],
+["杠精","杠，即抬杠；精，即精通。指「抬杠成瘾」的人，这种人往往不问真相、不求是非，为反对而反对、为争论而争论。","用例","杠精"]]},
+
+{y:2019, src:"中国作家网", pick:"文明因交流而多彩，文明因互鉴而丰富", pickFrom:"文明互鉴", words:[
+["文明互鉴","互鉴即相互借鉴；指世界上不同文明之间加强交流、相互借鉴。","原句","文明因交流而多彩，文明因互鉴而丰富"],
+["区块链","信息技术领域术语，本质是一个共享数据库，数据具有「不可伪造」「全程留痕」「可以追溯」「公开透明」「集体维护」等特征。","原句","把区块链作为核心技术自主创新的重要突破口"],
+["硬核","译自英语 hardcore，原指力量感强、节奏激烈的说唱音乐风格；后引申为「很厉害」「很彪悍」「很刚硬」。","用例","硬核科幻"],
+["融梗","梗来源于「哏」，本指艺术作品中的笑点，也指情节、片段及创意；融梗即把别人精彩的创意融合进自己的作品中。","用例","融梗"],
+["××千万条，××第一条","源自电影《流浪地球》反复出现的安全提示语「道路千万条，安全第一条。行车不规范，亲人两行泪」；随后使用范围扩大，衍生出通用造句格式，如「健康千万条，睡眠第一条」。","用例","××千万条，××第一条"],
+["柠檬精","字面意思是「柠檬成精」，柠檬味酸，与嫉妒他人时「心中酸溜溜」的感觉相合；最初用在他人身上嘲讽其嫉妒，近来贬义色彩淡化，也用于自嘲、表达对他人的羡慕。","用例","柠檬精"],
+["996","指一种工作制度：早上 9 点上班，晚上 9 点下班，每周工作 6 天，常出现在互联网等高科技公司；2019 年因程序员公开抵制及相关争议引发社会广泛讨论。","用例","996"],
+["我太难/南了","「我太难了」出自快手视频网站上的一个「土味视频」，主播扶额诉说压力；随后出现以麻将牌「南风」代「难」的表情包，也说成「我太南了」。其流行是普通网民希望释放生活压力的心理表现。","用例","我太难 / 南了"],
+["我不要你觉得，我要我觉得","出自 2019 年暑期热播的综艺节目《中餐厅》，是「店长」黄晓明的经典台词，将盲目自信及独断专行表现得淋漓尽致；其流行反映了人们对霸道、蛮横人格的嘲笑和反感。","原句","我不要你觉得，我要我觉得"],
+["霸凌主义","霸凌，音译自英语「bully」，指横行霸道、恃强凌弱；霸凌主义，指用「霸凌」的方式处理国与国之间的矛盾，是一个引起世界各国人民关注的国际热词。","用例","霸凌主义"]]},
+
+{y:2020, src:"人民日报客户端", pick:"人民至上，生命至上", pickFrom:"人民至上，生命至上", words:[
+["人民至上，生命至上","体现「以人民为中心」的价值追求，抗疫取得重大战略成果的根本指导准则。","用例","人民至上，生命至上"],
+["逆行者","2020 年对新冠疫情阻击战中涌现出的先进个人和集体的称呼。","用例","逆行者"],
+["飒","本用以描写风声；现在流行的「飒」特指帅气利落、潇洒清爽，多用于女性。","用例","飒"],
+["后浪","2020 年五四青年节前夕，短视频《后浪》成为舆论焦点，词由此流行。","原句","《后浪》"],
+["神兽","2020 年上半年受疫情影响中小学延期开学，「神兽」成为居家上网课孩子的代称。","用例","神兽"],
+["直播带货","通过互联网平台使用直播技术进行线上展示、导购、销售的新型商品交易形式，是「新一代电子商务模式」。","用例","直播带货"],
+["双循环","2020 年 5 月中共中央政治局常委会会议提出「构建国内国际双循环相互促进的新发展格局」，党的十九届五中全会再次提出「以国内大循环为主体、国内国际双循环相互促进」，此后走进大众视野、成为社会广泛关注的「热词」。","用例","双循环"],
+["打工人","流传中适用范围扩大，几乎成了各行各业劳动者的统称。","用例","打工人"],
+["内卷","从大学生群体中「出圈」，各行各业内部的非理性竞争都以「内卷」称之。","用例","内卷"],
+["凡尔赛文学","一种「以低调的方式进行炫耀」的话语模式，先抑后扬、明贬暗褒、自说自话，假装用苦恼的口吻炫耀自己。","用例","凡尔赛文学"]]},
+
+{y:2021, src:"咬文嚼字（官方公众号）", pick:"小康不小康，关键看老乡", pickFrom:"小康", words:[
+["百年未有之大变局","2017 年 12 月习近平总书记在一次讲话中提出，此后在重要会议和场合多次提及。","原句","放眼世界，我们面对的是百年未有之大变局"],
+["小康","党的十八大明确「全面建成小康社会」目标，2021 年建党百年庆祝大会上宣告已全面建成小康社会。","原句","小康不小康，关键看老乡"],
+["赶考","中华人民共和国成立前夕，党中央从西柏坡动身前往北京时毛泽东同志所说，后用于「走好新的赶考之路」。","原句","今天是进京赶考的日子"],
+["双减","「减轻义务教育阶段学生作业负担和校外培训负担」的简称，2021 年 5 月中央深改委第十九次会议审议通过相关意见。","用例","双减"],
+["碳达峰，碳中和","碳达峰指二氧化碳排放不再增长、达到峰值后开始下降；碳中和指通过植树造林、节能减排等抵消自身排放量，实现「零排放」。","原句","力争 2030 年前二氧化碳排放达到峰值，努力争取 2060 年前实现碳中和"],
+["野性消费","2021 年 7 月河南特大洪灾，某国产运动品牌捐赠 5000 万元物资低调赈灾，网友涌入直播间下单，主播劝理性消费，弹幕喊出此句。","原句","我要野性消费"],
+["破防","本指突破防御，最初是网游用语；后引申为心理防线被攻破，如今多指内心受到触动后的共鸣与感动。","原句","这处细节让网友直呼「破防」了"],
+["鸡娃","「打鸡血」流传至今多用于调侃精神亢奋状态；升学竞争下家长逼迫孩子大量补习，这种养育方式被调侃为「给孩子打鸡血」，简称「鸡娃」。","原句","给孩子打鸡血"],
+["躺平","本指平卧，引申指休息；如今多指一种「不作为」「不反抗」「不努力」的生活态度，以此为理念的群体即「躺平族」。","用例","躺平族"],
+["元宇宙","前身是「元界」，最早出现在一本科幻小说中，指平行于现实世界的虚拟数字世界；2021 年 10 月底一家网络公司更名「元宇宙」引起广泛关注。","用例","元宇宙"]]},
+
+{y:2022, src:"中国作家网", pick:"烟火气是家人团坐，灯火可亲；烟火气是国泰民丰，岁月安好", pickFrom:"烟火气", words:[
+["踔厉奋发，勇毅前行","踔厉，意为亢奋昂扬、精神振奋；奋发，意为精神振作、情绪高涨；勇毅前行，义为勇敢坚毅地向前进。在全面建设社会主义现代化国家的实践中成为全社会流行的「热词」。","用例","踔厉奋发，勇毅前行"],
+["中国式现代化","中国式即中国样式、中国特色；中国式现代化即有中国特色的现代化，是中国共产党领导的社会主义现代化。","原句","创造了中国式现代化新道路"],
+["新赛道","党的二十大报告提出「开辟发展新领域新赛道」，含义进一步演化，可指一切新的起点、新的征程，以及新的努力、新的气象。","原句","开辟发展新领域新赛道，不断塑造发展新动能新优势"],
+["大白","指身着白色隔离防护服、投身抗疫前线的医务人员及志愿者。","用例","大白"],
+["烟火气","来源于古汉语，本义指「烧煮食物的气味」；时下流行义指生机盎然、充满活力的生活气息。","原句","烟火气是家人团坐，灯火可亲；烟火气是国泰民丰，岁月安好"],
+["天花板","本指室内天棚；英语以「天花板」比喻最高限度、上限，传入中文后引申指无法超越的「最高点、顶峰」。","用例","天花板"],
+["拿捏","现今流行的「拿捏」常和一个简单手势的表情包一起使用，搭配对象几乎无所不包：可以「拿捏」人表示完全掌握，「拿捏」事表示彻底搞定，也可指对过程设计精准、对结果控制自如。","用例","拿捏"],
+["雪糕刺客","「刺客」原指用武器进行暗杀的人，通常行踪隐秘、在目标毫无防备时给予致命一击；天价雪糕包装普通、混迹于低价雪糕中，消费者结账时才发现遭受暗算，仿佛遭遇「刺客」。","用例","雪糕刺客"],
+["精神内耗","内耗，本指机器等空耗的能量，引申指无谓消耗的精力、物力；精神内耗则是精神上、心理上无用的消耗，若长期存在有害身心健康。","用例","精神内耗"],
+["沉浸式","「沉浸」即浸入水中，引申比喻人处于某种气氛或思想活动中；「沉浸式」指在活动中全情投入，过滤无关知觉，达成融合体验，获得充分的心理愉悦，如「沉浸式阅读」。","用例","沉浸式"]]},
+
+{y:2023, src:"央广网", pick:"正是人民的双向奔赴，让中美关系一次次从低谷重回正道", pickFrom:"双向奔赴", words:[
+["新质生产力","代表一种生产力的跃迁，是科技创新发挥主导作用、摆脱传统增长路径、符合高质量发展要求的生产力。","原句","积极培育未来产业，加快形成新质生产力，增强发展新动能"],
+["双向奔赴","2023 年 11 月中美元首旧金山会晤期间，习主席在欢迎宴会演讲中使用，引起强烈共鸣。","原句","正是人民的双向奔赴，让中美关系一次次从低谷重回正道"],
+["人工智能大模型","一系列基于大模型的人工智能应用相继问世，其中 ChatGPT、「文心一言」等已在社会生产、生活方面产生广泛影响。","用例","ChatGPT"],
+["村超","由「乡村足球超级联赛」缩略而成；2023 年 5 月 13 日贵州榕江「和美乡村足球超级联赛」开赛。","用例","村超"],
+["特种兵式旅游","文化和旅游消费持续复苏回暖下火遍全网的新型旅游方式，核心要义是用尽可能少的成本享受尽可能多的旅游资源。","用例","特种兵式旅游"],
+["显眼包","「显眼」指明显而容易被看到、因而引人注目，「包」用在动词、形容词后面指具有某种特点的人；原本略带「嫌弃」意味，如今褒扬意味明显，也可指同类中脱颖而出的事物。","用例","显眼包"],
+["搭子","就是「搭档」，方言里原指「一起打牌的人」；后使用范围扩大，一起从事某种活动的同伴皆泛称「搭子」，互动控制在满足特定需求的范围内，被视为一种无压力社交。","用例","搭子"],
+["多巴胺××","「多巴胺」是一种神经递质，「多巴胺穿搭」走红后引申出「快乐因子」的含义；从可视的色彩到不可视的抽象概念都能用，如「多巴胺景区」「多巴胺漫步」「多巴胺饮食」。","用例","多巴胺 ××"],
+["情绪价值","本为营销学概念，指顾客感知的情绪收益与情绪成本之差；如今用于描述人际关系，指一个人影响他人情绪的能力，给他人带来舒服、愉悦和稳定的情绪越多，情绪价值就越高。","用例","情绪价值"],
+["质疑××，理解××，成为××","出自社交平台对电视剧《爱情公寓》的解读，逐渐变成一个造句格式广泛流行，如「质疑父母，理解父母，成为父母」，呈现对认知对象从质疑到理解再到认同的过程。","用例","质疑 ××，理解 ××，成为 ××"]]},
+
+{y:2024, src:"央视网", pick:"上海 city 不 city 啊？", pickFrom:"city不city", words:[
+["数智化","数字化和智能化的融合体，即在数字化基础上引入自主学习、决策优化、预测分析等智能化高级技术。","用例","数智化"],
+["智能向善","指人工智能的发展必须有利于更好增进人类福祉，既推动产业变革和经济发展，又让社会更加美好，实现可持续发展。","原句","以人为本"],
+["未来产业","指由前沿技术驱动，具有战略性、引领性、颠覆性的前瞻性新兴产业，包括未来制造、未来信息、未来材料、未来能源、未来空间和未来健康等新赛道。","用例","未来产业"],
+["city不city","美国博主保保熊记录在中国旅游的短视频对话走红；「city」指时髦、洋气、现代化，也指刺激、开心的感觉。","原句","上海 city 不 city 啊？"],
+["硬控","「控」即控制，「硬控」即强行控制；最早来源于游戏中使玩家一定时间内无法操控角色的技能，后扩展为形容某事物让人无法转移视线和关注。","用例","硬控"],
+["水灵灵地×××","出自一位韩国女歌手展示照片拼贴画时说的话，网友纷纷效仿造句，可用于强调、突出，也可用于调侃、自嘲。","原句","我就这么水灵灵地在中间，周围都是可怕的姐姐们"],
+["班味","上班后因任务繁重、条件艰苦、关系复杂等表现出的眼神疲惫、面容憔悴、不修边幅等状态。","原句","一旦上过班，你的气质就会改变了"],
+["松弛感","「松弛」既可指不紧张，也可指不严格；如今的「松弛感」一般指面对压力时从容应对、善待自己、不慌张、不焦虑的心理状态。","用例","松弛感"],
+["银发力量","「银发」借指老年人，「银发力量」指老年群体在社会各个领域产生的不可忽视的力量；「银发浪潮」「银发市场」「银发经济」等「银发」族词语也不断发展壮大。","用例","银发力量"],
+["小孩哥/小孩姐","「小孩」泛指未成年人，「哥」「姐」用于非亲属关系一般是敬称；指在某方面具有过人才能的孩子，成年人自叹不如，便在「小孩」后加上表示敬意的「哥/姐」称呼他们。","用例","小孩哥 / 小孩姐"]]},
+
+{y:2025, src:"光明网", pick:"从从容容、游刃有余，匆匆忙忙、连滚带爬", pickFrom:"从从容容、游刃有余，匆匆忙忙、连滚带爬", words:[
+["韧性","源自生态学术语，指「弹性」「恢复力」或「抗逆力」；2025 年榜单中用以见证经济与个体的抗风险力量。","原句","中国经济韧性强、潜力大、活力足"],
+["具身智能","指具有物理载体的智能体（如人形机器人），与「离身智能」（如 DeepSeek）相对；2025 年进入政府工作报告。","用例","具身智能"],
+["苏超","「江苏省城市足球联赛」的简称，2025 年国内最具热度的群众体育赛事之一。","用例","苏超"],
+["赛博对账","「赛博」是 cyber 一词的音译，意为与网络有关；「对账」比喻双方拿着各自的「生活账本」核对彼此的「数据」，以消除信息差带来的误解和偏见。2025 年初中美网民在社交平台的跨文化对话，打破了对彼此的刻板印象。","用例","赛博对账"],
+["数字游民","与共享办公空间和远程办公方式有关，指厌倦「996」和通勤压力、以远程工作与旅居生活为可能性的年轻人。","用例","数字游民"],
+["谷子","英文 goods（商品）的谐音，二次元圈内代指动漫、游戏等作品的周边产品；2025 年从小众圈层走向公开讨论。","用例","谷子"],
+["预制××","预制，义为「预先制作」。2025 年该词的流行与预制菜的公共话题密切相关，其后「预制」超越食品领域成为一个强大的隐喻，比喻被标准化、流程化、去个性化生产打造出来的人和事物，如「预制人」「预制内容」。","用例","预制 ××"],
+["活人感","指个人在社交媒体或日常生活中展现出的真实、生动的特质，给人一种「鲜活如生」的直观感受；其流行折射出智能时代人们对质朴的人情味和温暖的烟火气的深切向往。","用例","活人感"],
+["××基础，××不基础","由穿搭博主《基础款显贵公式》中「上身基础，下身就不基础」扩展为调侃日常生活的万能句式，通过「基础」与「不基础」的鲜明对比形成幽默反差，如「工资基础，消费不基础」。","用例","××基础，××不基础"],
+["从从容容、游刃有余，匆匆忙忙、连滚带爬","源自一段以夸张语调批评市政管理混乱的视频，被改编成歌曲《没出息》后走红；网友借以调侃理想状态与现实窘境的鲜明对比，以自嘲消解压力。","原句","从从容容、游刃有余，匆匆忙忙、连滚带爬"]]},
+
+{y:2026, src:"光明日报", pick:"你的中式 DNA 觉醒了", pickFrom:"中式DNA觉醒", words:[
+["词元","译自 Token，指数据、信息或物理对象的最小处理单元；在大语言模型中是理解、处理、生成信息的最小语义单元。","用例","词元 +1"],
+["手搓","本义是用手把东西反复搓揉；如今强调全过程手工完成，而非 AI 模式化产出。","用例","手搓 PPT +4"],
+["××友好型","源自 X-friendly 的意译，指制度、环境、设施、政策经专门设计，适配、便利、保障某一目标群体。","原句","老年友好型社区 +2"],
+["新大众××","由「新大众文艺」平移到学术、历史、教育等领域，延伸出「新大众学术」「新大众历史」「新大众教育」等。","原句","繁荣互联网条件下新大众文艺 +3"],
+["夯爆了","「夯」本义是砸地基、压实、夯实；「夯爆了」义为好到极致、强到极点、十分出彩，属程度极高的正面评价。","原句","央视舞美夯爆了"],
+["不烧心","本指食物吃下后不反酸、胸口没有烧灼不适；引申出「靠谱、不踩雷、不闹心」，形容品质靠谱、让人安心的商品或服务。","原句","贵是贵点，但吃了不烧心 +1"],
+["中国购物开箱（China Haul）","指海外博主在社交平台分享在中国购买各种商品并进行开箱展示；随免签、支付便利、退税改革而在海外社交平台广为流传。","用例","China Haul +1"],
+["大结果","原指将婚恋视为资源置换、一旦「成交」便视为拿到「大结果」；真正破圈流行是对这套「成功学」的价值解构，青年反向玩梗，把凑满外卖满减、准时拿工资、睡个好觉等微小安稳收获都戏称为「大结果」。","用例","大结果"],
+["一人公司","译自 One Person Company，缩写为 OPC。法律层面指只有一个股东的公司，员工人数不受限；如今流行的「一人公司」指一个人借助 AI 智能体和自动化工具，以「单人＋AI 智能体＋数字工具」闭环完成公司业务的超级个体创业模式。","用例","一人公司"],
+["中式DNA觉醒","缘起于修仙小说的「血脉觉醒」；把中国人的文化习惯、生活本能和审美偏好等比作刻在 DNA 里的密码。","原句","你的中式 DNA 觉醒了 +1"]]}
+];
+
+/* 年度解码 */
+const DECODE = [
+ [2016,"屏幕里的全民造句","「洪荒之力」来自奥运赛后采访，「蓝瘦，香菇」来自一段素人自拍视频，「葛优躺」来自情景剧截图，「友谊的小船说翻就翻」来自微博漫画——这一年的引爆点几乎都是一段可被截图、可被空耳、可被改写的素材。「一言不合就xx」与「翻船体」本身就是造句格式，说明能成为流行语的，不只是被看见的金句，更是人人能接上一句的模板。另一边，「供给侧」「工匠精神」把政策话语带进日常词表，官方语汇与网络语态第一次在同一张榜单里并排。"],
+ [2017,"大词与小节拍","「不忘初心」「砥砺奋进」随十九大主题与主题宣传进入各行各业，「共享」由共享单车延出充电宝、雨伞，是技术成熟后长出的新经济模式；「流量」「有温度」分别从访问量、物理暖意挪到人气与人文关怀。另一端，「油腻」「尬」「怼」「打call」「可能XXX假XXX」全是情绪的小节拍：用一个字、一个句式就能给处境命名。宏大叙事与轻量吐槽共用一套语言，是这一年最鲜明的气候。"],
+ [2018,"给关系重新命名","「命运共同体」「店小二」「教科书式」把集体、服务与规范写进公共话语；「官宣」「确认过眼神」「退群」则在处理关系：谁有权宣布、如何确认、要不要退出。「锦鲤」把好运变成可转发的图像，「佛系」「巨婴」「杠精」给三种人格贴上标签。当一个词能替人们把说不清的相处状态一句话讲明白，它就从评论区走进了年度榜单。"],
+ [2019,"压力有了读音","「996」「我太难/南了」「我不要你觉得，我要我觉得」分别对应工作制度、生活压力与对霸道人格的反感；「柠檬精」把嫉妒写成可自嘲的身份，「融梗」「××千万条，××第一条」则是创作与造句层面的复制。「区块链」「硬核」「文明互鉴」「霸凌主义」把技术、文艺与国际议题压成四字或短句。这一年上榜的词，多半带着明确的情绪出口：难、酸、硬、杠。"],
+ [2020,"疫情改写词表","抗疫直接贡献了「人民至上，生命至上」「逆行者」「飒」与居家语境里的「神兽」；「直播带货」「双循环」是生产与流通方式变化后被大众反复听到的新词；「后浪」由五四前夕的短视频点燃，「打工人」「内卷」「凡尔赛文学」则把身份焦虑、非理性竞争与炫耀式话语做成自嘲模板。公共事件提供新词，日常情绪负责把它们留住。"],
+ [2021,"时间节点与个体姿态","「百年未有之大变局」「小康」「赶考」是建党百年这一时间坐标上的关键词；「双减」「碳达峰，碳中和」来自政策文本，「野性消费」由一次赈灾捐赠后的直播间弹幕点燃，「破防」从网游术语变成内心被触动。与之相对，「鸡娃」「躺平」「元宇宙」分别指向被推着走、不想走、以及去别处走。国家叙事、政策名词与个体姿态在同一年并列，词表像一份时代切片。"],
+ [2022,"在不确定里找安稳","「踔厉奋发，勇毅前行」「中国式现代化」「新赛道」给出向前的方向；「大白」「烟火气」把抗疫现场与「家人团坐，灯火可亲」的日常写成可感知的画面；「天花板」「拿捏」「沉浸式」是夸赞与掌控感的通用件；「雪糕刺客」「精神内耗」则精准命中被暗算与自我消耗两种不适。越是外部节奏剧烈，越需要一批词来命名安稳与消耗。"],
+ [2023,"关系、复苏与情绪计价","「新质生产力」「人工智能大模型」是技术与产业的新名词；「双向奔赴」从元首会晤演讲进入日常，专指关系里的相互靠近；「村超」「特种兵式旅游」对应文旅消费复苏；「搭子」「显眼包」「多巴胺××」「情绪价值」把社交拆成低压力、可计量、可搭配的模块；「质疑××，理解××，成为××」用三段式收编了认知转变的全过程。这一年的词，擅长把关系与感受做成可套用的公式。"],
+ [2024,"技术语汇与身体状态","「数智化」「智能向善」「未来产业」来自技术前沿与治理讨论；「city不city」由海外博主在华旅游短视频走红，把洋气、刺激感压成一句问句；「硬控」「水灵灵地×××」是游戏与综艺梗的扩散；「班味」「松弛感」「银发力量」「小孩哥/小孩姐」分别给上班后的疲惫、面对压力的从容、老年群体的力量与过人才能的孩子命了名。技术词与身体感、年龄感并排，是这一年的张力所在。"],
+ [2025,"真实感成为稀缺品","「韧性」「具身智能」「苏超」「赛博对账」从经济、技术、群众赛事与跨文化对话里各自取景；「数字游民」「谷子」「预制××」「活人感」围绕同一组追问：人被流程标准化之后，还剩下多少真实。「××基础，××不基础」与「从从容容、游刃有余，匆匆忙忙、连滚带爬」把理想与现实的落差做成可复制的句式和自嘲。能上榜的词，往往同时提供了一个新名词和一句能替自己解围的话。"],
+ [2026,"与 AI 同场造词","「词元」「手搓」「一人公司」直接由大模型与智能体催生：前者是最小语义单元，中者强调非 AI 的手工完成，后者是「单人＋AI 智能体＋数字工具」的超级个体；「××友好型」「新大众××」延续制度与文艺话语的平移；「夯爆了」「不烧心」「大结果」「中式DNA觉醒」把评价、安心、微小收获与文化本能写成玩梗；「中国购物开箱（China Haul）」则随免签、支付便利、退税改革走向海外社交平台。这一年的词表，几乎是人与 AI、中国与世界互相打量时留下的一行行注释。"]
+];
+
+/* ===================== 工具 ===================== */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const hue = i => (200 + i*31) % 360;
+const pc = i => `hsl(${hue(i)},72%,66%)`;
+const pd = i => `hsl(${(hue(i)+28)%360},62%,24%)`;
+const pg = i => `hsla(${hue(i)},85%,68%,.48)`;
+
+/* ===================== 星空 canvas ===================== */
+(function(){
+  const c=$("#stars"),x=c.getContext("2d");let W,H,pts=[],meteors=[];
+  function resize(){W=c.width=innerWidth*devicePixelRatio;H=c.height=innerHeight*devicePixelRatio;c.style.width=innerWidth+"px";c.style.height=innerHeight+"px";
+    pts=Array.from({length:220},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.5*devicePixelRatio+.3,a:Math.random(),s:Math.random()*.012+.003}));}
+  resize();addEventListener("resize",resize);
+  function loop(){
+    x.clearRect(0,0,W,H);
+    for(const p of pts){p.a+=p.s;const al=.25+Math.abs(Math.sin(p.a))*.72;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(220,235,255,${al})`;x.fill();}
+    if(Math.random()<.006&&meteors.length<2)meteors.push({x:Math.random()*W*.7+W*.2,y:Math.random()*H*.4,l:0,v:6+Math.random()*7});
+    meteors=meteors.filter(m=>{m.l+=m.v*devicePixelRatio;const g=x.createLinearGradient(m.x,m.y,m.x-m.l*.7,m.y-m.l*.32);
+      g.addColorStop(0,"rgba(190,235,255,.85)");g.addColorStop(1,"rgba(190,235,255,0)");x.strokeStyle=g;x.lineWidth=1.4*devicePixelRatio;
+      x.beginPath();x.moveTo(m.x,m.y);x.lineTo(m.x-m.l*.7,m.y-m.l*.32);x.stroke();return m.l<320*devicePixelRatio;});
+    requestAnimationFrame(loop);
+  }loop();
+})();
+
+/* ===================== 星河：11 颗星球 ===================== */
+function buildOrbit(){
+  const o=$("#orbit"),w=o.clientWidth,h=o.clientHeight;
+  o.querySelectorAll(".planet").forEach(e=>e.remove());
+  const rx=Math.min(w*.42,560),ry=Math.min(h*.36,230);
+  YEARS.forEach((Y,i)=>{
+    const a=(-90+i*(360/YEARS.length))*Math.PI/180;
+    const el=document.createElement("div");el.className="planet";
+    el.style.left=(w/2+rx*Math.cos(a))+"px";el.style.top=(h/2+ry*Math.sin(a))+"px";
+    el.style.setProperty("--pc",pc(i));el.style.setProperty("--pd",pd(i));el.style.setProperty("--pg",pg(i));
+    el.innerHTML=`<div class="sphere"></div><div class="yr">${Y.y}</div><div class="tip">年度摘句 · ${esc(Y.pick)}<br><span style="color:var(--cyan)">— ${Y.y} · ${esc(Y.pickFrom)}</span></div>`;
+    el.onclick=e=>openPlanet(i,e);
+    o.appendChild(el);
+  });
+}
+
+/* ===================== 第二层：词树 ===================== */
+const NODES=[ [24,30],[30,16],[34,48],[40,66],[26,78],[76,30],[70,16],[66,48],[60,66],[74,78] ];
+let curYear=0,curWord=0;
+function openPlanet(i,ev){
+  curYear=i;const Y=YEARS[i];
+  const v=$("#planetView");
+  if(ev&&ev.currentTarget){const r=ev.currentTarget.getBoundingClientRect();
+    v.style.transformOrigin=`${r.left+r.width/2}px ${r.top+r.height/2}px`;}
+  else v.style.transformOrigin="50% 45%";
+  const g=$("#ground");g.style.setProperty("--pc",pc(i));g.style.setProperty("--pd",pd(i));g.style.setProperty("--pg",pg(i));
+  $("#pvTitle").textContent=Y.y+" · 年度词树";
+  $("#pvMeta").textContent=`ANNUAL LIST · ${String(i+1).padStart(2,"0")} / 11　共 10 条 · 主要依据 ${Y.src}`;
+  $("#pvPick").textContent=`年度摘句 · ${Y.pick} — ${Y.y} · ${Y.pickFrom}`;
+  const bp=$("#branchPaths"),lf=$("#leafs"),nl=$("#nodeLayer");
+  bp.innerHTML="";lf.innerHTML="";nl.innerHTML="";
+  Y.words.forEach((w,k)=>{
+    const [nx,ny]=NODES[k],side=nx<50?-1:1;
+    const ry=24+ny*.68, cx=(50+nx)/2+side*4, cy=ny-6;
+    bp.innerHTML+=`<path d="M50,${ry} Q${cx},${cy} ${nx},${ny}"/>`;
+    const mx=(50+nx)/2,my=(ry+ny)/2;
+    bp.innerHTML+=`<path class="twiglet" d="M${mx},${my} Q${mx+side*3},${my-4} ${mx+side*7},${my-9}"/>`;
+    lf.innerHTML+=`<circle class="leaf" cx="${nx}" cy="${ny}" r=".55" style="animation-delay:${k*.28}s"/>`;
+    const d=document.createElement("div");d.className="word-node";
+    d.style.left=nx+"%";d.style.top=ny+"%";d.style.animationDelay=(k*.07)+"s";
+    d.innerHTML=`${esc(w[0])}<span class="no">No.${String(k+1).padStart(2,"0")}</span>`;
+    d.onclick=()=>openWord(k);
+    nl.appendChild(d);
+  });
+  lf.innerHTML+=`<circle class="leaf" cx="50" cy="10" r=".85" style="animation-delay:.2s"/>`;
+  $("#planetView").classList.add("open");
+  document.body.style.overflow="hidden";
+}
+function closePlanet(){$("#planetView").classList.remove("open");$("#wordCard").classList.remove("open");document.body.style.overflow="";}
+
+/* ===================== 第三层：词条档案 ===================== */
+/* 释义按原文顺序切分：首个"转向流行义"标志之前为原始意思，之后为网络流行义；文字不增不减 */
+const TURN=/；后|，后|；如今|，如今|，如今多指|走红后|时下|现在流行的|流行义指|网络流行语中翻出新意|后引申|后扩展|后扩大|后用来|后泛指|后含义引申|近年用来|进入我国后扩大为|随后使用范围扩大|使用范围扩大|后使用范围扩大|含义进一步演化|引申指|引申出|引申比喻|扩大为|衍生出|后演化出新义|如今使用已经泛化|其后|真正破圈流行是对/;
+const ORIGIN=/本指|本义|原指|本用以|本为|字面意思是|本是一种|译自|源自|来源于古汉语|前身是|最早出现|应是从|独立出来|来源于「哏」|读 duì/;
+function splitDef(def){
+  const m=def.match(TURN);
+  if(m&&m.index>0)return [def.slice(0,m.index),def.slice(m.index)];
+  // 次选：首句含本义 / 词源线索时，按原文首个分号或句号分栏
+  const first=def.match(/^[^；。]*[；。]/);
+  if(first&&ORIGIN.test(first[0])&&def.length>first[0].length)
+    return [first[0],def.slice(first[0].length)];
+  return ["",def];
+}
+function openWord(k){
+  curWord=k;const Y=YEARS[curYear],w=Y.words[k],[origin,popular]=splitDef(w[1]);
+  const no=String(k+1).padStart(2,"0");
+  $("#cardBody").innerHTML=`
+    <button class="close-x" onclick="closeWord()">×</button>
+    <div class="card-top"><h2>${esc(w[0])}</h2><span class="card-tag">${Y.y} · No.${no}</span></div>
+    <div class="field"><div class="lab">原始意思 / 词源溯源 · ORIGIN</div>
+      <div class="val ${origin?"":"empty"}">${origin?esc(origin):"档案未单列本义或词源（该词为当年新造词或新提法），以下为词条档案全文"}</div></div>
+    <div class="field"><div class="lab">成为网络流行词以后 / BUZZWORD SENSE</div><div class="val">${esc(popular)}</div></div>
+    <div class="field"><div class="lab">${w[2]} / EXAMPLE</div><div class="val quote">${esc(w[3])}</div></div>
+    <div class="card-note">主要依据：${esc(Y.src)}。</div>
+    <div class="card-foot">
+      <button class="nav-word" onclick="stepWord(-1)">← 上一个词</button>
+      <button class="back-btn" onclick="closeWord()">返回 ${Y.y} 词树</button>
+      <button class="nav-word" onclick="stepWord(1)">下一个词 →</button>
+    </div>`;
+  $("#wordCard").classList.add("open");
+}
+function closeWord(){$("#wordCard").classList.remove("open");}
+function stepWord(d){openWord((curWord+d+10)%10);}
+
+/* ===================== 画卷内容 ===================== */
+function buildPaper(){
+  // 词条总库
+  const sel=$("#corpYear");
+  sel.innerHTML='<option value="">全部年份</option>'+YEARS.map(Y=>`<option value="${Y.y}">${Y.y}</option>`).join("");
+  function renderCorp(){
+    const q=$("#corpSearch").value.trim().toLowerCase(),yv=sel.value;
+    let n=0,html="";
+    YEARS.forEach(Y=>{if(yv&&String(Y.y)!==yv)return;
+      Y.words.forEach((w,k)=>{
+        const hay=(w[0]+w[1]+w[3]).toLowerCase();if(q&&hay.indexOf(q)<0)return;n++;
+        html+=`<div class="corp" data-y="${Y.y}" data-k="${k}"><em>${Y.y} · ${String(k+1).padStart(2,"0")}</em><b>${esc(w[0])}</b><span>${esc(w[1])}</span></div>`;
+      });});
+    $("#corpList").innerHTML=html||'<div class="corp">未检索到词条</div>';
+    $("#corpCount").textContent=`当前显示 ${n} 条`;
+    $("#corpList").querySelectorAll(".corp[data-y]").forEach(e=>e.onclick=()=>{
+      const i=YEARS.findIndex(Y=>Y.y==e.dataset.y);openPlanet(i);setTimeout(()=>openWord(+e.dataset.k),420);
+    });
+  }
+  sel.onchange=renderCorp;$("#corpSearch").oninput=renderCorp;renderCorp();
+
+  // 词语星图
+  $("#mapGrid").innerHTML=YEARS.map((Y,i)=>`<div class="map-dot" data-i="${i}" style="--pc:${pc(i)};--pd:${pd(i)};--pg:${pg(i)}"><i></i><b>${Y.y}</b><small>共 10 条</small></div>`).join("");
+  $("#mapGrid").querySelectorAll(".map-dot").forEach(e=>e.onclick=()=>{closePlanet();$("#galaxy").scrollIntoView({behavior:"smooth"});setTimeout(()=>openPlanet(+e.dataset.i),700);});
+
+  // 切片观察
+  $("#sliceGrid").innerHTML=YEARS.map(Y=>`<div class="slice"><div class="y">${Y.y} · 年度摘句</div><q>${esc(Y.pick)}</q><div class="y" style="margin-top:8px">— ${Y.y} · ${esc(Y.pickFrom)}</div></div>`).join("");
+
+  // 来源索引
+  $("#srcList").innerHTML=YEARS.map((Y,i)=>`<div><b>${Y.y}</b>${esc(Y.src)} <span style="color:#9a7c46;font-size:11px">· ANNUAL LIST ${String(i+1).padStart(2,"0")} / 11</span></div>`).join("");
+
+  // 年度解码
+  $("#decodeList").innerHTML=DECODE.map(([y,t,p])=>`<div class="decode-item"><h4><span>${y}</span>${esc(t)}</h4><p>${esc(p)}</p></div>`).join("");
+
+  // 卷内导航
+  const names=["词条总库","词语星图","切片观察","来源索引","年度解码"];
+  $("#paperNav").innerHTML=names.map((n,i)=>`<button data-i="${i}">${n}</button>`).join("");
+  $("#paperNav").querySelectorAll("button").forEach(b=>b.onclick=()=>goPanel(+b.dataset.i));
+}
+function goPanel(i){
+  const pi=$("#paperInner"),p=$("#panel-"+i);
+  if(!$("#scrollPaper").classList.contains("open"))toggleScroll();
+  $("#paperNav").querySelectorAll("button").forEach((b,k)=>b.classList.toggle("on",k===i));
+  $("#nav").querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.panel===String(i)));
+  setTimeout(()=>{pi.scrollTo({left:p.offsetLeft,behavior:"smooth"});},420);
+}
+function toggleScroll(){
+  const p=$("#scrollPaper"),open=p.classList.toggle("open");
+  $("#toggleScroll").textContent=open?"收 起 画 卷":"展 开 画 卷";
+  if(open)setTimeout(()=>$("#scrollSec").scrollIntoView({behavior:"smooth",block:"start"}),260);
+}
+$("#toggleScroll").onclick=toggleScroll;
+
+/* ===================== 导航 / 键盘 / 其他 ===================== */
+$("#nav").querySelectorAll("button").forEach(b=>b.onclick=()=>{
+  $("#nav").querySelectorAll("button").forEach(x=>x.classList.remove("on"));b.classList.add("on");
+  if(b.dataset.panel!==undefined){goPanel(+b.dataset.panel);return;}
+  $("#"+b.dataset.go).scrollIntoView({behavior:"smooth"});
+});
+$("#pvBack").onclick=closePlanet;
+$("#wordCard").onclick=e=>{if(e.target.id==="wordCard")closeWord();};
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"){
+    if($("#wordCard").classList.contains("open"))closeWord();
+    else if($("#planetView").classList.contains("open"))closePlanet();
+  }
+  if(e.key==="/"&&!["INPUT","SELECT","TEXTAREA"].includes(document.activeElement.tagName)){
+    e.preventDefault();if(!$("#scrollPaper").classList.contains("open"))toggleScroll();
+    setTimeout(()=>{goPanel(0);$("#corpSearch").focus();},450);
+  }
+  if($("#wordCard").classList.contains("open")){
+    if(e.key==="ArrowLeft")stepWord(-1);if(e.key==="ArrowRight")stepWord(1);
+  }
+});
+addEventListener("scroll",()=>{
+  const y=scrollY,h=innerHeight;
+  const ids=["hero","galaxy","scrollSec"];
+  let act=ids[0];ids.forEach(id=>{if($("#"+id).offsetTop<=y+h*.4)act=id;});
+  $("#nav").querySelectorAll("button").forEach(b=>{if(b.dataset.panel!==undefined||!b.dataset.go)return;b.classList.toggle("on",b.dataset.go===act);});
+},{passive:true});
+addEventListener("resize",buildOrbit);
+buildOrbit();buildPaper();
+</script>
+</body>
+</html>
